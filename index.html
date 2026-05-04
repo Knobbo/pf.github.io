@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Knobbo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Portfolio</div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#introduction" class="nav-link">Introduction</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#bio" class="nav-link">Bio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <section id="introduction" class="section active">
+        <div class="container">
+            <h1 class="section-title">Welcome to My Portfolio</h1>
+            <p class="section-subtitle">Professional introduction to who I am and what I do.</p>
+            <p>I'm a passionate developer creating innovative solutions. Explore my work and get in touch!</p>
+        </div>
+    </section>
+
+    <section id="bio" class="section">
+        <div class="container">
+<h2 class="section-title">Bio</h2>
+            <p>FiveM developer specializing in realistic roleplay servers and custom resources for GTA V multiplayer. Experienced in Lua scripting, client/server synchronization, NUI interfaces, and database integration (MySQL/ESX/QB-Core).</p>
+            <ul>
+                <li><strong>Key Skills:</strong> FiveM resource development, ESX/QB-Core frameworks, Lua/C#, MySQL optimization, vehicle/resource synchronization</li>
+                <li><strong>Projects:</strong> Custom HUDs, job systems (police/EMS), advanced economy systems, realistic vehicle handling</li>
+            </ul>
+            <p>Collaborating with roleplay communities to create immersive experiences.</p>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Project: Noobo Van Jobs</h2>
+            <p class="section-subtitle">Cleaned-up FiveM RP job script for high-stakes van robberies.</p>
+            
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Core Features</h3>
+                    <ul>
+                        <li>• 4 Difficulty levels (Easy → Insane) with special item rewards</li>
+                        <li>• Dynamic AI goons combat with accuracy/health scaling</li>
+                        <li>• ox_target zones for van loot/paper retrieval</li>
+                        <li>• Police dispatch alerts (ps-dispatch integration)</li>
+                        <li>• qbx_core/ox_lib compatible, clean Lua code</li>
+                        <li>• Random spawn locations, blips, progress bars</li>
+                    </ul>
+                </div>
+                
+                <div class="project-card code-snippet">
+                    <h3>📝 Key Code Example (Mission Config - config/server.lua)</h3>
+                    <pre><code>[1] = {
+    location = vector4(2196.24, 5608.29, 53.50, 337.77),
+    level = "easy",
+    goons = {
+        [1] = {model = "g_m_y_lost_01", weapon = "WEAPON_PISTOL", health = 200},
+        // ... more goons
+    },
+    rewards = {
+        rareChance = 5,
+        common = {items = {{item = "black_money", min = 10000, max = 20000}}},
+        rare = {items = {{item = "goldbar", min = 1, max = 1}}}
+    }
+},</code></pre>
+
+                </div>
+            </div>
+
+            <div class="project-buttons">
+                <a href="file:///c:/Users/Craig/Downloads/sudo-vanjobs/noobo-vanjobs" class="contact-btn" target="_blank">
+                    <i class="fas fa-download"></i> Download Resource (Local)
+                </a>
+                <a href="#" class="contact-btn" onclick="navigator.clipboard.writeText('c:/Users/Craig/Downloads/sudo-vanjobs/noobo-vanjobs'); alert('Path copied!');">
+                    <i class="fas fa-copy"></i> Copy Path
+                </a>
+                <a href="https://github.com/knobbo" class="contact-btn github">
+                    <i class="fab fa-github"></i> GitHub (More Projects)
+                </a>
+            </div>
+            <p style="margin-top: 2rem; font-style: italic; color: var(--text-secondary);">
+                Install in FiveM resources folder and add to server.cfg: ensure noobo-vanjobs
+            </p>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+
+        <div class="container">
+            <h2 class="section-title">Contact Details</h2>
+            <div class="contact-buttons">
+                <a href="https://github.com/knobbo" target="_blank" class="contact-btn github">
+                    <i class="fab fa-github"></i> GitHub @knobbo
+                </a>
+                <a href="https://discord.com/users/knobend" target="_blank" class="contact-btn discord">
+                    <i class="fab fa-discord"></i> Discord @knobend
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
